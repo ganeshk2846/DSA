@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/ganeshk2846/DSA/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/ganeshk2846/DSA/tree/master/0319-bulb-switcher) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ganeshk2846/DSA/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/ganeshk2846/DSA/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/ganeshk2846/DSA/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/ganeshk2846/DSA/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/ganeshk2846/DSA/tree/master/1140-stone-game-ii) |
@@ -228,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/ganeshk2846/DSA/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/ganeshk2846/DSA/tree/master/0191-number-of-1-bits) |
 | [0268-missing-number](https://github.com/ganeshk2846/DSA/tree/master/0268-missing-number) |
+| [0672-bulb-switcher-ii](https://github.com/ganeshk2846/DSA/tree/master/0672-bulb-switcher-ii) |
 | [0832-flipping-an-image](https://github.com/ganeshk2846/DSA/tree/master/0832-flipping-an-image) |
 | [1386-cinema-seat-allocation](https://github.com/ganeshk2846/DSA/tree/master/1386-cinema-seat-allocation) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/ganeshk2846/DSA/tree/master/2220-minimum-bit-flips-to-convert-number) |
@@ -345,6 +347,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ganeshk2846/DSA/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/ganeshk2846/DSA/tree/master/0543-diameter-of-binary-tree) |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/ganeshk2846/DSA/tree/master/0671-second-minimum-node-in-a-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/ganeshk2846/DSA/tree/master/0672-bulb-switcher-ii) |
 | [1267-count-servers-that-communicate](https://github.com/ganeshk2846/DSA/tree/master/1267-count-servers-that-communicate) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/ganeshk2846/DSA/tree/master/2331-evaluate-boolean-binary-tree) |
 | [3310-remove-methods-from-project](https://github.com/ganeshk2846/DSA/tree/master/3310-remove-methods-from-project) |
@@ -359,6 +362,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0111-minimum-depth-of-binary-tree](https://github.com/ganeshk2846/DSA/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/ganeshk2846/DSA/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/ganeshk2846/DSA/tree/master/0199-binary-tree-right-side-view) |
+| [0672-bulb-switcher-ii](https://github.com/ganeshk2846/DSA/tree/master/0672-bulb-switcher-ii) |
 | [1267-count-servers-that-communicate](https://github.com/ganeshk2846/DSA/tree/master/1267-count-servers-that-communicate) |
 | [3310-remove-methods-from-project](https://github.com/ganeshk2846/DSA/tree/master/3310-remove-methods-from-project) |
 ## Binary Tree
